@@ -1,0 +1,5 @@
+# Ignore python venv stuff:
+lib
+bin
+include
+pyvenv.cfg
